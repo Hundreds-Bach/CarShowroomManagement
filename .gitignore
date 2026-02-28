@@ -1,0 +1,61 @@
+# Compiled class files
+*.class
+
+# Build artifacts
+build/
+dist/
+*.jar
+*.war
+*.ear
+
+# NetBeans IDE files
+nbproject/private/
+nbproject/build-impl.xml
+nbproject/genfiles.properties
+build.xml
+manifest.mf
+
+# IDE configuration
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Test output
+test/
+*.log
+
+# Data files (if containing test data)
+data/brands.txt
+data/cars.txt
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# VS Code
+.vscode/
